@@ -32,7 +32,7 @@ Create and run a new container from an image. For further info see [here](https:
 ### `-v`
 Bind mount a volume. For further info see [here](https://docs.docker.com/reference/cli/docker/container/run/#volume).
 ### `~/Movies/:/mnt`
-Mounts `"user home directory"/Movies`, usually `/Users/[username]/Movies` to `/mnt` of docker container.
+Mounts `"user home directory"/Movies`, usually `/Users/[username]/Movies`, to `/mnt` of docker container.
 ### `untrunc`
 The base command for untrunc CLI.
 ```
